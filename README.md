@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📖 My Kisah Bounty Skill
+# 📖 Bounty Skill
 
 **One complete bug bounty workflow — from picking a program to writing the report.**
 
@@ -27,7 +27,7 @@ A single, complete skill file (1,000+ lines) that teaches your AI agent how to h
 
 ### Option A — Download the ZIP
 
-Grab `my-kisah-bounty-skill.zip` from the [Releases](https://github.com/IpongJkBase/Bounty-Skill/releases) page, unzip it, and drop the folder into your agent's skills directory.
+Grab `bounty-skill.zip` from the [Releases](https://github.com/IpongJkBase/Bounty-Skill/releases) page, unzip it, and drop the folder into your agent's skills directory.
 
 ### Option B — Clone
 
@@ -44,22 +44,22 @@ Then copy the skill folder to your agent:
 | OpenAI / other agents | your agent's skills directory |
 
 ```bash
-cp -r Bounty-Skill/skills/my-kisah-bounty-skill ~/.claude/skills/
+cp -r Bounty-Skill/skills/bounty-skill ~/.claude/skills/
 ```
 
 ### Option C — Single file
 
 ```bash
-mkdir -p ~/.claude/skills/my-kisah-bounty-skill
-curl -o ~/.claude/skills/my-kisah-bounty-skill/SKILL.md \
-  https://raw.githubusercontent.com/IpongJkBase/Bounty-Skill/main/skills/my-kisah-bounty-skill/SKILL.md
+mkdir -p ~/.claude/skills/bounty-skill
+curl -o ~/.claude/skills/bounty-skill/SKILL.md \
+  https://raw.githubusercontent.com/IpongJkBase/Bounty-Skill/main/skills/bounty-skill/SKILL.md
 ```
 
 Restart or reload your agent, then try:
 
-> "Use the my-kisah-bounty-skill to hunt a Medium–High bug. Recap first before submitting anything."
+> "Use the bounty-skill to hunt a Medium–High bug. Recap first before submitting anything."
 
-To remove it, just delete the `my-kisah-bounty-skill` folder.
+To remove it, just delete the `bounty-skill` folder.
 
 ## 🧭 What's inside
 
@@ -88,7 +88,7 @@ To remove it, just delete the `my-kisah-bounty-skill` folder.
 ```
 Bounty-Skill/
 ├── skills/
-│   └── my-kisah-bounty-skill/
+│   └── bounty-skill/
 │       └── SKILL.md
 ├── README.md
 └── LICENSE
