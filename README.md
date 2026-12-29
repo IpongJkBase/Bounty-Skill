@@ -2,23 +2,83 @@
 
 # 📖 Bounty Skill
 
-### One workflow. Start to finish. No wasted submissions.
-
-**Pick a program that can actually pay → prove the bug twice → recheck it until it survives your own attacks → report it like a human.**
-
 [![Version](https://img.shields.io/badge/version-2.0.0-blue?style=for-the-badge)](https://github.com/IpongJkBase/Bounty-Skill/releases/tag/v2.0.0)
 [![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](LICENSE)
 [![Skill](https://img.shields.io/badge/skill-SKILL.md-orange?style=for-the-badge)](bounty-skill/SKILL.md)
 [![Lines](https://img.shields.io/badge/skill%20size-1087%20lines-purple?style=for-the-badge)](bounty-skill/SKILL.md)
-[![Agents](https://img.shields.io/badge/works%20with-Claude%20%7C%20Hermes%20%7C%20OpenAI%20%7C%20any%20agent-black?style=for-the-badge)](#-install-in-1-minute)
+[![Agents](https://img.shields.io/badge/works%20with-Claude%20%7C%20Hermes%20%7C%20OpenAI%20%7C%20any%20agent-black?style=for-the-badge)](#-install-the-skill)
 
 [⬇️ Download ZIP](https://github.com/IpongJkBase/Bounty-Skill/releases/tag/v2.0.0) •
 [📄 Read the skill](bounty-skill/SKILL.md) •
-[🚀 Quick start](#-install-in-1-minute) •
+[🚀 Quick start](#-install-the-skill) •
 [💬 Example prompts](#-example-prompts) •
 [❓ FAQ](#-faq)
 
 </div>
+
+---
+
+## 🚀 Install the skill
+
+<div align="center">
+
+### ⚡ One file. One minute. Any agent. ⚡
+
+**Download → drop it in your skills folder → restart your agent → start hunting.**
+
+</div>
+
+| Step | What you do | Time |
+|---|---|---|
+| 1️⃣ | Download **`bounty-skill.zip`** from the [latest release](https://github.com/IpongJkBase/Bounty-Skill/releases/tag/v2.0.0) | 10 seconds |
+| 2️⃣ | Extract it into your agent's skills folder (table below) | 20 seconds |
+| 3️⃣ | Restart or reload your agent | 10 seconds |
+| 4️⃣ | Say: *“Use the bounty skill…”* | done ✅ |
+
+### 📦 Option A — Download the ZIP (easiest)
+
+1. Go to the [latest release](https://github.com/IpongJkBase/Bounty-Skill/releases/tag/v2.0.0)
+2. Download **`bounty-skill.zip`**
+3. Extract it into your agent's skills folder
+4. Restart or reload your agent
+
+### 🧬 Option B — Clone the repo
+
+```bash
+git clone https://github.com/IpongJkBase/Bounty-Skill.git
+cp -r Bounty-Skill/bounty-skill <your-skills-dir>/
+```
+
+### 🎯 Option C — Single file, straight from GitHub
+
+```bash
+mkdir -p <your-skills-dir>/bounty-skill
+curl -L https://raw.githubusercontent.com/IpongJkBase/Bounty-Skill/main/bounty-skill/SKILL.md \
+  -o <your-skills-dir>/bounty-skill/SKILL.md
+```
+
+### 🗂️ Where is my skills folder?
+
+| Agent | Skills folder |
+|---|---|
+| **Claude Code** | `~/.claude/skills/` |
+| **Hermes** | `~/.hermes/skills/` |
+| **OpenAI / Codex-style agents** | your agent's configured skills directory |
+| **Any other agent** | wherever it loads `SKILL.md` folders from — check its docs |
+
+After installing, your folder should look like this:
+
+```text
+<your-skills-dir>/
+└── bounty-skill/
+    └── SKILL.md
+```
+
+> ✅ **Check it worked:** ask your agent *“Use the bounty skill and recap the proof gate.”* If it answers with code evidence + local PoC + clean control, you're in.
+
+### 🗑️ Remove it
+
+Delete the `bounty-skill` folder. That's it. No config, no leftovers.
 
 ---
 
@@ -178,55 +238,6 @@ Missing headers alone, report-only CSP, self-XSS, trivial info disclosure, harde
 
 ---
 
-## 🚀 Install in 1 minute
-
-This is a plain `SKILL.md` skill. If your agent reads skill folders, it can use this.
-
-### Option A — Download the ZIP (easiest)
-
-1. Go to the [latest release](https://github.com/IpongJkBase/Bounty-Skill/releases/tag/v2.0.0)
-2. Download **`bounty-skill.zip`**
-3. Extract it into your agent's skills folder (see table below)
-4. Restart or reload your agent
-
-### Option B — Clone the repo
-
-```bash
-git clone https://github.com/IpongJkBase/Bounty-Skill.git
-cp -r Bounty-Skill/bounty-skill <your-skills-dir>/
-```
-
-### Option C — Single file download
-
-```bash
-mkdir -p <your-skills-dir>/bounty-skill
-curl -L https://raw.githubusercontent.com/IpongJkBase/Bounty-Skill/main/bounty-skill/SKILL.md \
-  -o <your-skills-dir>/bounty-skill/SKILL.md
-```
-
-### Where is my skills folder?
-
-| Agent | Skills folder |
-|---|---|
-| **Claude Code** | `~/.claude/skills/` |
-| **Hermes** | `~/.hermes/skills/` |
-| **OpenAI / Codex-style agents** | your agent's configured skills directory |
-| **Any other agent** | wherever it loads `SKILL.md` folders from — check its docs |
-
-After installing, your folder should look like this:
-
-```text
-<your-skills-dir>/
-└── bounty-skill/
-    └── SKILL.md
-```
-
-### Remove it
-
-Delete the `bounty-skill` folder. That's it. No config, no leftovers.
-
----
-
 ## 💬 Example prompts
 
 Copy, paste, adapt:
@@ -271,7 +282,7 @@ Nothing gets submitted on a hunch. Every candidate must pass **all three**:
 ✅  Clean control    the same test on fixed/expected behavior passes clean
 ```
 
-Missing one? It's **"unproven"** — held, not sent. That one rule prevents most duplicates, most informative closures, and most wasted credits.
+Missing one? It's **"unproven"** — held, not sent. That one rule prevents most duplicates, most informative closures, and most lost credits.
 
 ---
 
