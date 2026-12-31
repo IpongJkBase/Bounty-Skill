@@ -1,7 +1,7 @@
 ---
 name: bounty-skill
 description: Original complete bug bounty workflow by ipongjkbase — free-submission cash/token programs only, scope and eligibility gate, recon, HexBrain duplicate research, every major vulnerability class in detail, code-evidence plus local PoC proof gate, PoC writing, intensive recheck with confidence scoring, human-like report templates, platform notes for HackerOne Bugcrowd YesWeHack Immunefi and email, submission tracking, and recap-before-submit. Use when hunting, validating, rechecking, or reporting a bug bounty finding.
-version: 2.0.0
+version: 2.1.0
 author: ipongjkbase
 license: MIT
 ---
@@ -34,7 +34,9 @@ This complete edition covers, in order:
 15. After submission: triage replies, duplicates, appeals, payout
 16. Writeup techniques checklist
 17. Error database — check before similar work
-18. Output discipline
+18. Additions in v2.1.0 — scope analysis, program selection,
+    duplicate check, origin IP, mobile pinning/deep links, chaining
+19. Output discipline
 
 ## The one rule
 
@@ -1047,6 +1049,60 @@ every $0 result becomes a gate check.
   channel request, let the user choose; never disclose publicly.
 - Weak hardening submitted as a bug → Medium–High gate exists for a
   reason; goodwill programs are the only exception, on user order.
+
+## Stage 16B — Additions in v2.1.0 (eight companion skills)
+
+Eight focused skills joined the local library (3,822 custom skills
+total). Their methods, rewritten briefly, fold into the stages above:
+
+### Scope analysis (extends Stage 3)
+Turn the program page into a table before any recon: in-scope assets,
+out-of-scope assets, excluded vulnerability classes, and special rules
+(rate limits, test accounts, disclosure window). Every candidate asset
+gets checked against that table first — an out-of-scope asset kills the
+finding no matter how good the PoC is. Re-read the table when the
+program updates its scope mid-hunt.
+
+### Program selection (extends Stage 1–2)
+Score a program before spending hours on it: payout history and
+realistic ranges, median first-response and resolution time, scope
+size versus hunter competition, and how much of the surface is fresh
+(new features, recent launches). A small program that pays and replies
+beats a famous one where every class is already picked clean. Walk
+away early when the score says so; time is the real budget.
+
+### Duplicate check before submit (extends Stage 5 and Stage 10)
+Right before drafting the report, search public disclosures and
+platform hacktivity for the same class on the same asset, plus your
+own local findings log. Verdict in one line: likely unique, possible
+duplicate, or high duplicate risk. High risk means strengthen the
+impact angle or hold the report — a duplicate close costs reputation
+and, on some platforms, a scarce submission credit.
+
+### Origin IP discovery (extends Stage 4)
+When a target sits behind a CDN or WAF, passive signals can reveal the
+origin: favicon hashes, historical DNS records, certificate SAN
+fields, analytics IDs shared across hosts. Use only passive sources,
+and only test an origin address if the program scope covers it —
+reaching around a WAF to an out-of-scope host is still out of scope.
+
+### Mobile: SSL pinning and deep links (extends Stage 6)
+For in-scope mobile apps: certificate pinning can be inspected in a
+lab build you control, to see what traffic the app really sends and
+what pinning does not protect (server-side flaws stay server-side).
+Deep links, custom URL schemes, intents, and exported components are
+an entry surface other apps and web pages can invoke — check what
+actions they trigger without authentication, and whether parameters
+are validated. Test on your own device and accounts only.
+
+### Exploit chaining (extends Stage 6 and Stage 9)
+A weak bug alone may sit below the severity gate; chained, it can
+cross it. Look for pairs where one flaw supplies what the other lacks:
+an open redirect feeding an OAuth flow, cache poisoning serving a
+stored payload, a low-privilege IDOR reaching an admin action. Prove
+the whole chain end to end in the PoC, not just the first link, and
+report the final impact honestly — chaining raises impact, it does
+not invent it.
 
 ## Stage 17 — Workflow summary
 

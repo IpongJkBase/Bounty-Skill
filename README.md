@@ -2,13 +2,13 @@
 
 # 📖 Bounty Skill
 
-[![Version](https://img.shields.io/badge/version-2.0.0-blue?style=for-the-badge)](https://github.com/IpongJkBase/Bounty-Skill/releases/tag/v2.0.0)
+[![Version](https://img.shields.io/badge/version-2.1.0-blue?style=for-the-badge)](https://github.com/IpongJkBase/Bounty-Skill/releases/tag/v2.1.0)
 [![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](LICENSE)
 [![Skill](https://img.shields.io/badge/skill-SKILL.md-orange?style=for-the-badge)](bounty-skill/SKILL.md)
-[![Lines](https://img.shields.io/badge/skill%20size-1087%20lines-purple?style=for-the-badge)](bounty-skill/SKILL.md)
+[![Lines](https://img.shields.io/badge/skill%20size-1143%20lines-purple?style=for-the-badge)](bounty-skill/SKILL.md)
 [![Agents](https://img.shields.io/badge/works%20with-Claude%20%7C%20Hermes%20%7C%20OpenAI%20%7C%20any%20agent-black?style=for-the-badge)](#-install-the-skill)
 
-[⬇️ Download ZIP](https://github.com/IpongJkBase/Bounty-Skill/releases/tag/v2.0.0) •
+[⬇️ Download ZIP](https://github.com/IpongJkBase/Bounty-Skill/releases/tag/v2.1.0) •
 [📄 Read the skill](bounty-skill/SKILL.md) •
 [🚀 Quick start](#-install-the-skill) •
 [💬 Example prompts](#-example-prompts) •
@@ -30,14 +30,14 @@
 
 | Step | What you do | Time |
 |---|---|---|
-| 1️⃣ | Download **`bounty-skill.zip`** from the [latest release](https://github.com/IpongJkBase/Bounty-Skill/releases/tag/v2.0.0) | 10 seconds |
+| 1️⃣ | Download **`bounty-skill.zip`** from the [latest release](https://github.com/IpongJkBase/Bounty-Skill/releases/tag/v2.1.0) | 10 seconds |
 | 2️⃣ | Extract it into your agent's skills folder (table below) | 20 seconds |
 | 3️⃣ | Restart or reload your agent | 10 seconds |
 | 4️⃣ | Say: *“Use the bounty skill…”* | done ✅ |
 
 ### 📦 Option A — Download the ZIP (easiest)
 
-1. Go to the [latest release](https://github.com/IpongJkBase/Bounty-Skill/releases/tag/v2.0.0)
+1. Go to the [latest release](https://github.com/IpongJkBase/Bounty-Skill/releases/tag/v2.1.0)
 2. Download **`bounty-skill.zip`**
 3. Extract it into your agent's skills folder
 4. Restart or reload your agent
@@ -305,7 +305,7 @@ Missing one? It's **"unproven"** — held, not sent. That one rule prevents most
 ```text
 Bounty-Skill/
 ├── bounty-skill/
-│   └── SKILL.md      ← the complete skill (1,087 lines, v2.0.0)
+│   └── SKILL.md      ← the complete skill (1,143 lines, v2.1.0)
 ├── README.md         ← you are here
 └── LICENSE           ← MIT
 ```
@@ -355,6 +355,19 @@ Yes — MIT license. Fork it, change the gates, add your own error database entr
 An honest estimate that a finding is accepted *and* paid, after recheck: scope, eligibility, duplicate risk (including private duplicates), prerequisites, and by-design risk all priced in. A falling confidence on recheck is reported falling — that's the system working.
 
 </details>
+
+---
+
+
+## 🆕 What's new in v2.1.0
+
+Eight companion skills joined the library (3,822 custom skills total):
+`scope-analysis`, `program-selection`, `duplicate-triage`, `dupcheck`,
+`origin-ip-discovery`, `ssl-pinning-bypass`, `deep-link-and-ipc-abuse`,
+and `chain-hunter`. Stage 16B folds their methods into this skill in
+brief original form: scope tables before recon, program scoring before
+committing time, a duplicate check right before submit, passive origin
+IP discovery, mobile pinning/deep-link surface, and exploit chaining.
 
 ---
 
